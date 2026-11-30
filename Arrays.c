@@ -144,7 +144,7 @@ int main(){
 
     return 0;
 }
-*/
+
 // bubble sort
 #include<stdio.h>
 int main(){
@@ -172,5 +172,71 @@ int main(){
 
     return 0;
 }
+    
+//second largest element in array.
+#include<stdio.h>
+int main(){
+    int a[5], largest, second;
+
+    printf("Enter 5 numbers: ");
+    for(int i=0; i<5; i++){
+        scanf("%d", &a[i]);
+    }
+
+    largest = second = a[0];
+
+    for(int i=1; i<5; i++){
+        if(a[i] > largest){
+            second = largest;
+            largest = a[i];
+        }
+        else if(a[i] > second && a[i] != largest){
+            second = a[i];
+        }
+    }
+
+    printf("Largest = %d\n", largest);
+    printf("Second largest = %d", second);
+
+    return 0;
+}
+*/
+
+//insertion sort.
+#include<stdio.h>
+
+int main()
+{
+    int a[5], key;
+
+    printf("Enter 5 numbers: ");
+    for(int i = 0; i < 5; i++)
+    {
+        scanf("%d", &a[i]);
+    }
+
+    for(int i = 1; i < 5; i++)
+    {
+        key = a[i];
+        int j = i - 1;
+
+        while(j >= 0 && a[j] > key)
+        {
+            a[j+1] = a[j];
+            j--;
+        }
+
+        a[j+1] = key;
+    }
+
+    printf("Sorted array: ");
+    for(int i = 0; i < 5; i++)
+    {
+        printf("%d ", a[i]);
+    }
+
+    return 0;
+}
+
        
 

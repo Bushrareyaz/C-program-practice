@@ -1,4 +1,5 @@
 //code 1 ; sum of two arrays stored in third:
+/*
 #include<stdio.h>
 int main() {
     int arr[2][2];
@@ -162,5 +163,31 @@ int main() {
 
     return 0;
 
-} 
+}
+    */
+// sum of diagonal elements
+#include<stdio.h>
+int main()
+{
+    int a[3][3], i, j, sum=0;
+
+    printf("Enter elements of matrix:\n");
+    for(i=0;i<3;i++)
+    {
+        for(j=0;j<3;j++)
+        {
+            scanf("%d",&a[i][j]);
+        }
+    }
+
+    // Sum of main diagonal elements
+    for(i=0;i<3;i++)
+    {
+        sum = sum + a[i][i];
+    }
+
+    printf("Sum of diagonal elements = %d",sum);
+
+    return 0;
+}
     
